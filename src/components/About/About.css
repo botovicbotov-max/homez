@@ -1,0 +1,75 @@
+
+.about-wrapper {
+    display: flex;
+    flex-direction: column;
+    margin-top: 70px;
+}
+
+.title-about {
+    font-family: var(--font-family);
+    font-weight: 700;
+    letter-spacing: 1px;
+    font-size: 40px;
+}
+.podTitle-about {
+    font-family: var(--font-family);
+    color: #9da09a;
+    font-weight: 500;
+    font-size: 23px;
+    word-break: normal;
+    max-width: 720px;
+}
+
+.opportunities {
+    display: flex;
+    text-align: center;
+    gap: 35px;
+    margin-top: 50px;
+}
+
+@media (max-width: 715px) {
+    .opportunities {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}
+
+.item-surce p {
+    font-family: var(--font-family);
+    font-size: 26px;
+    font-weight: 600;
+}
+
+.item-surce span {
+    font-family: var(--font-family);
+    line-height: 1px;
+    color: #838383;
+}
+
+.history {
+    margin-top: 120px;
+}
+
+.title-history {
+    font-family: var(--font-family);
+    font-size: 28px;
+    font-weight: 600;
+    margin-bottom: 40px;
+}
+
+.text-historys {
+    display: flex;
+    gap: 45px;
+}
+
+@media (max-width: 915px) {
+    .text-historys {
+        flex-wrap: wrap;
+    }
+}
+
+.text {
+    width: 500px;
+    font-family: var(--font-family);
+    color: #838383;
+}
